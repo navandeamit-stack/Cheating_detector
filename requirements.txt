@@ -1,0 +1,5 @@
+opencv-python>=4.8
+mediapipe==0.10.15
+protobuf==4.25.3
+numpy<2
+pygame>=2.5
